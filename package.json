@@ -26,22 +26,22 @@
     "typecheck": "bun node_modules/@typescript/native/bin/tsc --noEmit"
   },
   "dependencies": {
-    "hono": "^4.13.7"
+    "hono": "^5.0.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@types/bun": "^1.4.1",
+    "@types/bun": "^1.4.5",
     "@typescript/native": "npm:typescript@^7.0.2",
-    "eslint": "^10.10.0",
-    "eslint-import-resolver-typescript": "^4.4.5",
-    "eslint-plugin-import-x": "^4.17.1",
-    "prettier": "^3.9.6",
+    "eslint": "^10.16.0",
+    "eslint-import-resolver-typescript": "^4.4.6",
+    "eslint-plugin-import-x": "^4.19.0",
+    "prettier": "^3.10.2",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.69.0"
+    "typescript-eslint": "^8.75.0"
   },
   "overrides": {
-    "@humanfs/node": "^0.16.8",
-    "brace-expansion": "^5.0.9",
+    "@humanfs/node": "^0.17.0",
+    "brace-expansion": "^5.1.4",
     "picomatch": "^4.0.7"
   }
 }
